@@ -44,4 +44,4 @@ I believe in thoughtful architecture, reliable systems, security by design and s
 **AI** &nbsp; <kbd>LangGraph</kbd>\
 **Cloud & DevOps** &nbsp; <kbd>Azure</kbd> <kbd>Google Cloud</kbd> <kbd>Docker</kbd> <kbd>Terraform</kbd>
 
-**Connect** · [LinkedIn](https://www.linkedin.com/in/ahmdalli)
+**Connect** · [LinkedIn](https://www.linkedin.com/in/ahmdalli) · [ahmd.ali.sabir@gmail.com](mailto:ahmd.ali.sabir@gmail.com) · +92 301 5306761

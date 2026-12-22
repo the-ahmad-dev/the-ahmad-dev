@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Ahmad Ali — Engineering intelligent systems.</title>
+  <desc id="d3">AI Engineering, System Architecture, Technical Leadership. Concept 3: premium typographic design with drafting-sheet details.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#0B1222"/>
+      <stop offset="1" stop-color="#0F1A31"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <clipPath id="clip3"><rect width="1280" height="400" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip3)">
+    <rect width="1280" height="400" fill="url(#bg3)"/>
+    <!-- contour arcs, bottom right -->
+    <g fill="none" stroke="#60A5FA" stroke-width="1">
+      <circle cx="1230" cy="430" r="120" stroke-opacity="0.18"/>
+      <circle cx="1230" cy="430" r="170" stroke-opacity="0.13"/>
+      <circle cx="1230" cy="430" r="220" stroke-opacity="0.09"/>
+      <circle cx="1230" cy="430" r="270" stroke-opacity="0.06"/>
+    </g>
+    <!-- drafting corner marks -->
+    <g stroke="#334155" stroke-width="1.5" fill="none">
+      <path d="M40 60 V40 H60"/><path d="M1220 40 H1240 V60"/>
+      <path d="M40 340 V360 H60"/><path d="M1240 340 V360 H1220"/>
+    </g>
+    <!-- monogram -->
+    <g font-family="Inter,'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+      <rect x="1112" y="72" width="88" height="88" rx="16" fill="none" stroke="#3B82F6" stroke-opacity="0.6" stroke-width="1.5"/>
+      <text x="1156" y="130" font-size="36" font-weight="700" fill="#E2E8F0" text-anchor="middle" letter-spacing="1">AA</text>
+    </g>
+
+    <!-- text -->
+    <g font-family="Inter,'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+      <rect x="80" y="78" width="28" height="3" rx="1.5" fill="#60A5FA"/>
+      <text x="120" y="86" font-size="17" font-weight="600" letter-spacing="4" fill="#93C5FD">AHMAD ALI</text>
+      <text x="76" y="182" font-size="80" font-weight="700" fill="#F8FAFC" letter-spacing="-1.5">Engineering</text>
+      <text x="76" y="266" font-size="80" font-weight="700" letter-spacing="-1.5"><tspan fill="url(#accent3)">intelligent</tspan><tspan fill="#F8FAFC"> systems.</tspan></text>
+      <path d="M80 298 H 760" stroke="#1E2B45" stroke-width="1.5"/>
+      <text x="80" y="342" font-size="28" font-weight="500" fill="#A5B4C8">AI Engineering · System Architecture · Technical Leadership</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="399" rx="18" fill="none" stroke="#94A3B8" stroke-opacity="0.22"/>
+</svg>
